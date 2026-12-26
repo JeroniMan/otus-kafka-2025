@@ -191,8 +191,8 @@ services:
 
       # BigQuery
       - GOOGLE_APPLICATION_CREDENTIALS=/app/secrets/gcp-sa.json
-      - BQ_SOURCE_PROJECT=${BQ_SOURCE_PROJECT:-p2p-data-warehouse}
-      - BQ_RESULTS_PROJECT=${BQ_RESULTS_PROJECT:-p2p-data-ai}
+      - BQ_SOURCE_PROJECT=${BQ_SOURCE_PROJECT:-gcp-project}
+      - BQ_RESULTS_PROJECT=${BQ_RESULTS_PROJECT:-gcp-project}
       - BQ_LOCATION=${BQ_LOCATION:-US}
       - BQ_RESULTS_DATASET=${BQ_RESULTS_DATASET:-ai_analytics_assistant}
 
